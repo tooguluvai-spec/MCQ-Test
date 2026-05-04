@@ -1,0 +1,5 @@
+{
+  "name": "🔴 MCQ & Q&A Super Fast Generator",
+  "description": "Professional tool for generating high-quality MCQs and Q&A HTML pages from text or PDFs. Features include PDF text extraction, AI-powered fact-checking, bilingual support (English/Odia), password protection, and customizable headers.",
+  "requestFramePermissions": []
+}
